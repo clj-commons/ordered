@@ -17,7 +17,7 @@
   ;;
   :clojure-1.10 {:override-deps {org.clojure/clojure {:mvn/version "1.10.3"}}}
   :clojure-1.11 {:override-deps {org.clojure/clojure {:mvn/version "1.11.4"}}}
-  :clojure-1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.6"}}}
+  :clojure-1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}}
   ;; Candidate release is :clojure-pre-* (ex. clojure-pre-1.13.0) (if any)
   :clojure-pre-1.13 {:override-deps {org.clojure/clojure {:mvn/version "1.13.0-alpha11"}}}
 
@@ -53,7 +53,7 @@
   ;; Linters
   ;;
   :clj-kondo {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.01"}}
-              :override-deps {org.clojure/clojure {:mvn/version "1.12.3"}}
+              :override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}
               :main-opts ["-m" "clj-kondo.main"]}
 
   :eastwood {:extra-deps {jonase/eastwood {:mvn/version "1.4.3"}}
