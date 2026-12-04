@@ -31,4 +31,6 @@ A big thank you to all the people who have contributed to `ordered`!
 * https://github.com/lread[@lread]
 
 == License
+Copyright © 2011-2026 Alan Malloy, additional contributions © 2018-2026 Daniel Compton, Naomi Bogart, and Lee Read.
+
 We honor the original Eclipse Public License link:LICENSE[LICENSE].

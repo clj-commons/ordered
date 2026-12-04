@@ -4,7 +4,7 @@
                            :sha "eace48e2e0fcc65a3986d696fb0b910fa5790a1c"}
         version-clj/version-clj {:mvn/version "2.0.3"}
         wevre/natural-compare {:mvn/version "0.0.10"}
-        com.github.liquidz/antq {:git/sha "06f01e9532ac165ca9a9c802f9817c52929cc56c"}
+        com.github.liquidz/antq {:git/sha "b9ba070f60ab126279f35dd88e05d64bfa458f2c"}
         io.github.babashka/deps-deploy {:mvn/version "0.0.1"}
         io.github.babashka/neil {:git/tag "v0.3.71" :git/sha "78e11f7"}}
  :tasks {:cli helper.cli/base-opts
@@ -17,7 +17,7 @@
          lint-kondo        {:exec-fn lint-kondo/task        :doc "lint with clj-kondo" }
          lint-eastwood     {:exec-fn lint-eastwood/task     :doc "lint with Eastwood"}
          lint-docstrings   {:exec-fn lint-docstrings/task   :doc "verify that public docstrings match between clj and cljs"}
-         lint-splint       {:extra-deps {io.github.noahtheduke/splint {:mvn/version "1.25.0"}}
+         lint-splint       {:extra-deps {io.github.noahtheduke/splint {:mvn/version "1.26.0"}}
                             :task noahtheduke.splint/-main
                             :doc "lint with splint"}
          test-clj          {:exec-fn test-clj/task          :doc "run tests against a version of Clojure"}
