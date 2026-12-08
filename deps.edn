@@ -52,7 +52,7 @@
   ;;
   ;; Linters
   ;;
-  :clj-kondo {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.01"}}
+  :clj-kondo {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.07"}}
               :override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}
               :main-opts ["-m" "clj-kondo.main"]}
 
